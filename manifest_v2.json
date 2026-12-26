@@ -1,0 +1,42 @@
+{
+  "item": {
+    "id": "com.dixian.tetris",
+    "restype": "quick_app",
+    "name": "俄罗斯方块",
+    "description": "腕上经典俄罗斯方块，支持滑动、点击两种操作模式，等级递增，记录最高分，手环单机",
+    "preview": [
+      "media/1000026898.png",
+      "media/1000026899.png",
+      "media/1000026900.png",
+      "media/1000026913.png"
+    ],
+    "icon": "media/1000026827.png",
+    "cover": "media/1000026898.png",
+    "author": [
+      {
+        "name": "aaa9178",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "俄罗斯方块官网可试玩",
+      "url": "https://dixiannb.github.io/jinshu/tetris.html",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "2.0.0",
+      "file_name": "downloads/com.dixian.tetris.release.2.0.0.rpk",
+      "versionCode": 14
+    },
+    "xmb9p": {
+      "version": "2.0.0",
+      "file_name": "downloads/com.dixian.tetris.release.2.0.0.rpk",
+      "versionCode": 14
+    }
+  },
+  "ext": {}
+}
