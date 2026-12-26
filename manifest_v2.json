@@ -3,7 +3,7 @@
     "id": "com.dixian.tetris",
     "restype": "quick_app",
     "name": "俄罗斯方块",
-    "description": "腕上经典俄罗斯方块，支持滑动、点击两种操作模式，等级递增，记录最高分，手环单机",
+    "description": "腕上经典俄罗斯方块，支持滑动、点击两种操作模式，等级递增，记录最高分，手环单机,支持升级，每消除8行升级一次，每次升级加速。",
     "preview": [
       "media/1000026898.png",
       "media/1000026899.png",
