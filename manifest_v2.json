@@ -36,6 +36,16 @@
       "version": "2.0.1",
       "file_name": "downloads/com.dixian.tetris.release.2.0.1(1).rpk",
       "versionCode": 15
+    },
+    "xmrw6": {
+      "version": "2.0.1",
+      "file_name": "downloads/俄罗斯方块-Watch6-v2.0.1.rpk",
+      "versionCode": 201
+    },
+    "xmrw5": {
+      "version": "2.0.1",
+      "file_name": "downloads/俄罗斯方块-Watch6-v2.0.1.rpk",
+      "versionCode": 201
     }
   },
   "ext": {}
