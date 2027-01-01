@@ -46,6 +46,16 @@
       "version": "2.0.1",
       "file_name": "downloads/俄罗斯方块-Watch6-v2.0.1.rpk",
       "versionCode": 201
+    },
+    "xmb11": {
+      "version": "2.1.0",
+      "file_name": "downloads/俄罗斯方块-Band11-v2.1.0-手环11.rpk",
+      "versionCode": 210
+    },
+    "xmb10nfc": {
+      "version": "2.1.0",
+      "file_name": "downloads/俄罗斯方块-Band11-v2.1.0-手环11.rpk",
+      "versionCode": 210
     }
   },
   "ext": {}
